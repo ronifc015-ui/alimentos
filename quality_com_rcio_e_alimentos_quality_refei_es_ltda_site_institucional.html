@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quality Comércio e Alimentos | Refeições &amp; Marmitex no Piçarra, Teresina - PI</title>
+  <meta name="description" content="Quality Comércio e Alimentos — Quality Refeições LTDA (CNPJ: 41.663.281/0001-40). Refeições caseiras, pratos executivos, marmitex e atendimento corporativo na Av. Honório de Paiva, Piçarra, Teresina - PI." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#FAF8F4',
+              soft: '#F3EFE7',
+            },
+            cardline: '#E7E2D8',
+            olive: {
+              deep: '#1B4332',
+              mid: '#2D6A4F',
+              light: '#40916C',
+              soft: '#EBF4EE',
+            },
+            amberfood: {
+              DEFAULT: '#D97706',
+              dark: '#B45309',
+              soft: '#FEF3C7',
+            },
+            ink: {
+              DEFAULT: '#1F2924',
+              soft: '#4B5751',
+              muted: '#6E7A74',
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            softcard: '0 12px 32px -14px rgba(27, 67, 50, 0.12)',
+            olivedeep: '0 22px 48px -18px rgba(27, 67, 50, 0.35)',
+            ambercta: '0 12px 26px -10px rgba(217, 119, 6, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F4;
+      color: #1F2924;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .hero-fresh-bg {
+      background-color: #FAF8F4;
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(45, 106, 79, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 12% 82%, rgba(217, 119, 6, 0.08) 0%, transparent 45%),
+        radial-gradient(rgba(27, 67, 50, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
+    }
+
+    .card-quality {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-quality:hover {
+      transform: translateY(-4px);
+      border-color: rgba(45, 106, 79, 0.45);
+      box-shadow: 0 20px 38px -16px rgba(27, 67, 50, 0.16);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-olive-mid selection:text-white">
+
+  <!-- ==================== 1. CABEÇALHO FIXO COM GLASSMORPHISM ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cream/85 backdrop-blur-md border-b border-cardline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logotipo / Monograma Exclusivo SVG "QR" com Folha -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-olive-deep flex items-center justify-center border border-olive-mid/40 group-hover:border-amberfood transition-colors duration-300 shadow-sm">
+          <svg class="w-8 h-8" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="38" height="38" rx="10" stroke="#D97706" stroke-width="1.3" stroke-opacity="0.7" />
+            <!-- Folha minimalista superior -->
+            <path d="M22 8.5C25.5 9 27.5 11.5 27.2 14.5C24.2 14.8 21.8 12.6 22 8.5Z" fill="#D97706" />
+            <path d="M22 8.5C18.8 9.2 17 11.5 17.4 14C20 14.2 21.8 12.2 22 8.5Z" fill="#52B788" fill-opacity="0.85" />
+            <!-- Monograma QR estilizado -->
+            <circle cx="17.5" cy="24.5" r="5.5" stroke="#FAF8F4" stroke-width="2" />
+            <path d="M20.5 27.5L23.5 31" stroke="#D97706" stroke-width="2.1" stroke-linecap="round" />
+            <path d="M26.5 30V19H30.2C32 19 33 20 33 21.8C33 23.4 31.9 24.4 30.2 24.4H26.5M29.8 24.4L33 30" stroke="#FAF8F4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-lg sm:text-xl font-bold tracking-tight text-olive-deep leading-none">
+            Quality Alimentos
+          </span>
+          <span class="block text-[10px] tracking-[0.22em] text-amberfood-dark uppercase mt-1 font-bold">
+            Quality Refeições
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink-soft">
+        <a href="#inicio" class="hover:text-olive-deep transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-olive-deep transition-colors">Sobre</a>
+        <a href="#cardapio" class="hover:text-olive-deep transition-colors">Cardápio</a>
+        <a href="#orcamento" class="hover:text-olive-deep transition-colors">Orçamento</a>
+        <a href="#contato" class="hover:text-olive-deep transition-colors">Contato</a>
+      </nav>
+
+      <!-- CTA + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openOrderModal('Prato Executivo da Casa')" class="bg-amberfood hover:bg-amberfood-dark text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition shadow-ambercta cursor-pointer">
+          Pedir / Orçamento
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl border border-cardline bg-white text-olive-deep hover:border-olive-mid transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-cardline px-6 py-5 space-y-2 text-sm shadow-softcard">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-ink hover:bg-olive-soft hover:text-olive-deep transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-ink hover:bg-olive-soft hover:text-olive-deep transition">Sobre</a>
+      <a href="#cardapio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-ink hover:bg-olive-soft hover:text-olive-deep transition">Cardápio</a>
+      <a href="#orcamento" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-ink hover:bg-olive-soft hover:text-olive-deep transition">Orçamento</a>
+      <a href="#contato" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-ink hover:bg-olive-soft hover:text-olive-deep transition">Contato</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO EDITORIAL EM DUAS COLUNAS ==================== -->
+  <section id="inicio" class="hero-fresh-bg pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-cardline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Conteúdo Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-olive-soft border border-olive-mid/25 text-olive-deep text-xs font-bold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-amberfood animate-pulse"></span>
+            Piçarra • Teresina - PI • Desde 2021
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.7rem] font-bold leading-[1.1] text-olive-deep">
+            Refeições com frescor, <span class="text-transparent bg-clip-text bg-gradient-to-r from-olive-mid via-olive-light to-amberfood italic">sabor caseiro</span> e padrão de qualidade.
+          </h1>
+
+          <p class="text-ink-soft text-base sm:text-lg max-w-2xl leading-relaxed">
+            A <strong class="text-olive-deep font-semibold">Quality Comércio e Alimentos (Quality Refeições LTDA)</strong> prepara diariamente pratos executivos, marmitex completas e soluções alimentares para empresas e famílias no bairro <strong class="text-olive-deep font-semibold">Piçarra, Teresina - PI</strong>.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#cardapio" class="bg-olive-deep hover:bg-olive-mid text-white font-bold px-7 py-4 rounded-xl transition shadow-softcard flex items-center gap-2.5">
+              <span>Ver Cardápio</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button onclick="openOrderModal('Prato Executivo da Casa')" class="px-7 py-4 rounded-xl border border-cardline bg-white hover:border-amberfood text-olive-deep font-semibold transition flex items-center gap-2 shadow-sm cursor-pointer">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Fazer Pedido / Orçamento
+            </button>
+          </div>
+
+          <!-- Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-cardline max-w-xl">
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-olive-deep">Desde 2021</p>
+              <p class="text-xs text-ink-muted mt-0.5">5 anos de atuação</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-amberfood-dark">Sabor Caseiro</p>
+              <p class="text-xs text-ink-muted mt-0.5">Feito todos os dias</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-olive-deep">Piçarra - PI</p>
+              <p class="text-xs text-ink-muted mt-0.5">Av. Honório de Paiva</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Institucional Lateral em Verde Profundo (#1B4332) -->
+        <div class="lg:col-span-5">
+          <div class="bg-olive-deep border border-olive-mid/40 rounded-3xl p-7 sm:p-9 shadow-olivedeep relative overflow-hidden text-white">
+            <div class="absolute -top-14 -right-14 w-44 h-44 bg-amberfood/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="flex flex-col items-center text-center border border-white/15 rounded-2xl p-6 sm:p-7 bg-white/5 relative z-10">
+              <div class="w-20 h-20 rounded-2xl bg-olive-deep border border-amberfood/50 flex items-center justify-center mb-4 shadow-md">
+                <svg class="w-14 h-14" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="40" height="40" rx="11" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.8" />
+                  <path d="M24 9.5C27.8 10.1 29.8 12.8 29.4 16C26.2 16.3 23.8 13.9 24 9.5Z" fill="#D97706" />
+                  <path d="M24 9.5C20.5 10.2 18.6 12.8 19 15.6C21.8 15.8 23.8 13.6 24 9.5Z" fill="#52B788" />
+                  <circle cx="19" cy="26.5" r="6" stroke="#FAF8F4" stroke-width="2.2" />
+                  <path d="M22.2 29.8L25.5 33.5" stroke="#D97706" stroke-width="2.3" stroke-linecap="round" />
+                  <path d="M29 32.5V20.5H33C35 20.5 36.1 21.7 36.1 23.6C36.1 25.3 34.9 26.4 33 26.4H29M32.5 26.4L36.1 32.5" stroke="#FAF8F4" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.26em] text-amber-300 font-bold">Restaurante &amp; Marmitex</span>
+              <h2 class="font-display text-2xl font-bold text-white mt-1">
+                Quality Comércio e Alimentos
+              </h2>
+              <p class="text-xs text-emerald-100/80 mt-1">
+                Av. Honório de Paiva — Bairro Piçarra, Teresina - PI
+              </p>
+
+              <div class="w-full h-px bg-white/15 my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-emerald-100/70">Horário</span>
+                  <span class="text-white font-semibold">Seg a Sáb, 10:30 às 15:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-emerald-100/70">WhatsApp Único</span>
+                  <a href="https://wa.me/558694824144" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:underline font-bold">(86) 9482-4144</a>
+                </div>
+                <div class="flex justify-between gap-2 pt-1">
+                  <span class="text-emerald-100/70">E-mail</span>
+                  <a href="mailto:jr6197914@gmail.com" class="text-emerald-50 hover:text-amber-300 font-medium truncate max-w-[195px]">jr6197914@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between text-xs text-emerald-100/75 px-1 relative z-10">
+              <span class="font-mono">CNPJ: 41.663.281/0001-40</span>
+              <button onclick="openOrderModal('Marmitex Executiva / Corporativa')" class="text-amber-300 hover:text-white font-bold transition cursor-pointer">
+                Pedir agora &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE A EMPRESA & 4 PILARES ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-cardline bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-amberfood-dark">Sobre a Empresa</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-olive-deep leading-tight">
+            5 anos entregando refeições frescas, saborosas e de confiança.
+          </h2>
+          <p class="text-ink-soft leading-relaxed">
+            Desde <strong class="text-olive-deep font-semibold">22 de abril de 2021</strong>, a <strong class="text-olive-deep font-semibold">Quality Refeições LTDA (Quality Comércio e Alimentos)</strong> atua na <strong class="text-olive-deep font-semibold">Avenida Honório de Paiva, no bairro Piçarra, em Teresina - PI</strong>, levando comida caseira bem preparada para o dia a dia de empresas e famílias.
+          </p>
+          <p class="text-ink-soft leading-relaxed">
+            De segunda a sábado, das <strong class="text-olive-deep font-semibold">10:30 às 15:00</strong>, unimos organização na cozinha, ingredientes selecionados e agilidade no atendimento para garantir uma refeição saborosa e pontual.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="bg-cream border border-cardline rounded-2xl p-6 card-quality">
+            <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive-deep flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c4.5 1 7 4.5 7 9a7 7 0 01-14 0c0-4.5 2.5-8 7-9zm0 0v9m0 0l-3 3" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-olive-deep mb-2">Ingredientes Selecionados</h3>
+            <p class="text-sm text-ink-soft leading-relaxed">
+              Preparo diário com alimentos frescos, temperos naturais e rigoroso cuidado em cada etapa da cozinha.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cardline rounded-2xl p-6 card-quality">
+            <div class="w-11 h-11 rounded-xl bg-amberfood-soft text-amberfood-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M6 16h12M8 8h8a4 4 0 014 4H4a4 4 0 014-4z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-olive-deep mb-2">Refeições Equilibradas</h3>
+            <p class="text-sm text-ink-soft leading-relaxed">
+              Cardápio variado com proteínas, carboidratos, guarnições e saladas que combinam sabor e nutrição.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cardline rounded-2xl p-6 card-quality">
+            <div class="w-11 h-11 rounded-xl bg-olive-soft text-olive-deep flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18l-2 10H5L3 7zm5 0V5a4 4 0 018 0v2" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-olive-deep mb-2">Marmitex &amp; Corporativo</h3>
+            <p class="text-sm text-ink-soft leading-relaxed">
+              Atendimento sob medida para equipes, escritórios e encomendas recorrentes com excelente custo-benefício.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cardline rounded-2xl p-6 card-quality">
+            <div class="w-11 h-11 rounded-xl bg-amberfood-soft text-amberfood-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-olive-deep mb-2">Atendimento Ágil</h3>
+            <p class="text-sm text-ink-soft leading-relaxed">
+              Pedidos organizados via WhatsApp com geração de protocolo exclusivo para agilizar sua retirada ou entrega.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CARDÁPIO & SOLUÇÕES FILTRÁVEL ==================== -->
+  <section id="cardapio" class="py-20 lg:py-24 border-b border-cardline bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-amberfood-dark">Cardápio &amp; Soluções</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-olive-deep mt-2">
+          Opções preparadas todos os dias
+        </h2>
+        <p class="text-ink-soft text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-olive-deep">Solicitar Item</strong> para abrir o pedido com o item já selecionado.
+        </p>
+
+        <!-- Filtros em Tempo Real -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-cardline shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-olive-deep text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="executivos" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-soft hover:text-olive-deep transition cursor-pointer">
+            Pratos Executivos
+          </button>
+          <button data-filter="marmitex" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-soft hover:text-olive-deep transition cursor-pointer">
+            Marmitex &amp; Combos
+          </button>
+          <button data-filter="grelhados" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-soft hover:text-olive-deep transition cursor-pointer">
+            Carnes &amp; Grelhados
+          </button>
+          <button data-filter="guarnicoes" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-ink-soft hover:text-olive-deep transition cursor-pointer">
+            Guarnições &amp; Saladas
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid com 8 Cards -->
+      <div id="menuGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="executivos" class="menu-card reveal bg-white border border-amberfood/50 rounded-2xl p-6 flex flex-col justify-between card-quality relative shadow-sm">
+          <span class="absolute -top-3 right-4 bg-amberfood text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Mais Pedido
+          </span>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-olive-mid font-bold">Pratos Executivos</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Prato Executivo da Casa</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Combinação completa com proteína do dia, arroz soltinho, feijão caseiro, farofa crocante e salada fresca.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Almoço diário</span>
+            <button onclick="openOrderModal('Prato Executivo da Casa')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="executivos" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-olive-mid font-bold">Pratos Executivos</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Filé de Frango à Parmegiana</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Frango empanado dourado ao molho de tomate caseiro com queijo derretido, arroz branco e purê cremoso.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Individual</span>
+            <button onclick="openOrderModal('Filé de Frango à Parmegiana')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="marmitex" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-amberfood-dark font-bold">Marmitex &amp; Combos</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Marmitex Executiva / Corporativa</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Embalagem prática e bem vedada que conserva a temperatura e o sabor, ideal para empresas e equipes.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">P, M e G</span>
+            <button onclick="openOrderModal('Marmitex Executiva / Corporativa')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="marmitex" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-amberfood-dark font-bold">Marmitex &amp; Combos</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Combo Família (Serve 4)</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Porção generosa com duas proteínas à escolha, arroz, feijão, macarrão, farofa e vinagrete para compartilhar.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Famílias &amp; Grupos</span>
+            <button onclick="openOrderModal('Combo Família (Serve 4)')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="grelhados" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-olive-mid font-bold">Carnes &amp; Grelhados</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Bife Acebolado na Chapa</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Corte bovino suculento selado no ponto certo com cebolas douradas e tempero especial da casa.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Preparado na hora</span>
+            <button onclick="openOrderModal('Bife Acebolado na Chapa')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="grelhados" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-olive-mid font-bold">Carnes &amp; Grelhados</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Frango Grelhado com Ervas</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Filé de peito de frango leve e macio, marinado em ervas frescas e grelhado sem excesso de óleo.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Opção saudável</span>
+            <button onclick="openOrderModal('Frango Grelhado com Ervas')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article data-category="guarnicoes" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-amberfood-dark font-bold">Guarnições &amp; Saladas</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Baião de Dois &amp; Farofa</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Clássico nordestino bem temperado com queijo coalho, acompanhado de farofa dourada crocante.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Acompanhamento</span>
+            <button onclick="openOrderModal('Baião de Dois & Farofa')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article data-category="guarnicoes" class="menu-card reveal bg-white border border-cardline rounded-2xl p-6 flex flex-col justify-between card-quality shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-amberfood-dark font-bold">Guarnições &amp; Saladas</span>
+            <h3 class="font-display text-xl font-bold text-olive-deep mt-2.5">Saladas Frescas da Estação</h3>
+            <p class="text-sm text-ink-soft mt-2 leading-relaxed">
+              Mix de folhas verdes higienizadas, tomate, cenoura ralada, pepino e molho leve preparado diariamente.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-cardline flex items-center justify-between">
+            <span class="text-xs text-ink-muted">Frescor diário</span>
+            <button onclick="openOrderModal('Saladas Frescas da Estação')" class="text-xs font-bold text-amberfood-dark hover:text-olive-deep flex items-center gap-1 cursor-pointer">
+              Solicitar Item <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. PEDIDO / ORÇAMENTO RÁPIDO ==================== -->
+  <section id="orcamento" class="py-20 lg:py-24 border-b border-cardline bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-amberfood-dark">Pedido / Orçamento Rápido</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-olive-deep mt-2">
+          Faça seu pedido ou solicite cotação
+        </h2>
+        <p class="text-ink-soft text-sm sm:text-base mt-2">
+          Gere um protocolo exclusivo (<span class="font-mono font-bold text-olive-deep">QR-XXXX</span>), copie o resumo ou envie direto pelo nosso WhatsApp oficial.
+        </p>
+      </div>
+
+      <div class="bg-cream border border-cardline rounded-3xl p-6 sm:p-9 shadow-softcard">
+        <form id="quickOrderForm" class="space-y-4" novalidate>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickName" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1.5">Nome / Empresa *</label>
+              <input type="text" id="quickName" required placeholder="Ex: João Silva ou Escritório Central" class="w-full px-4 py-3 rounded-xl bg-white border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+            </div>
+            <div>
+              <label for="quickPhone" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1.5">WhatsApp *</label>
+              <input type="tel" id="quickPhone" required placeholder="(86) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-white border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickItem" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1.5">Categoria / Item *</label>
+              <select id="quickItem" class="w-full px-4 py-3 rounded-xl bg-white border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid">
+                <option value="Prato Executivo da Casa">Prato Executivo da Casa</option>
+                <option value="Filé de Frango à Parmegiana">Filé de Frango à Parmegiana</option>
+                <option value="Marmitex Executiva / Corporativa">Marmitex Executiva / Corporativa</option>
+                <option value="Combo Família (Serve 4)">Combo Família (Serve 4)</option>
+                <option value="Bife Acebolado na Chapa">Bife Acebolado na Chapa</option>
+                <option value="Frango Grelhado com Ervas">Frango Grelhado com Ervas</option>
+                <option value="Baião de Dois & Farofa">Baião de Dois &amp; Farofa</option>
+                <option value="Saladas Frescas da Estação">Saladas Frescas da Estação</option>
+                <option value="Fornecimento Recorrente p/ Empresas">Fornecimento Recorrente p/ Empresas</option>
+              </select>
+            </div>
+            <div>
+              <label for="quickQty" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1.5">Quantidade Estimada *</label>
+              <input type="text" id="quickQty" required placeholder="Ex: 1 unidade, 10 marmitex/dia..." class="w-full px-4 py-3 rounded-xl bg-white border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+            </div>
+          </div>
+
+          <div>
+            <label for="quickNotes" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1.5">Observações *</label>
+            <textarea id="quickNotes" rows="3" required placeholder="Ex: Retirada às 12h, preferência de acompanhamentos ou bairro para entrega." class="w-full px-4 py-3 rounded-xl bg-white border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid resize-none"></textarea>
+          </div>
+
+          <div id="quickError" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+          <button type="submit" class="w-full bg-olive-deep hover:bg-olive-mid text-white font-bold py-3.5 rounded-xl transition shadow-softcard cursor-pointer">
+            Gerar Protocolo QR-XXXX
+          </button>
+        </form>
+
+        <!-- Resultado do Protocolo -->
+        <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-white border border-olive-mid/35 space-y-3 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-display text-lg font-bold text-olive-deep">Solicitação Registrada</span>
+            <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-amberfood text-white font-mono text-xs font-bold"></span>
+          </div>
+
+          <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-ink-soft bg-cream p-4 rounded-xl border border-cardline leading-relaxed"></pre>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-cardline bg-cream hover:border-olive-mid text-olive-deep text-xs font-bold transition cursor-pointer">
+                Copiar Pedido
+              </button>
+              <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+                Enviar pelo WhatsApp
+              </button>
+            </div>
+            <span id="quickCopyFeedback" class="text-xs text-emerald-700 font-bold hidden">Pedido copiado!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. LOCALIZAÇÃO & CONTATO ==================== -->
+  <section id="contato" class="py-20 lg:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-amberfood-dark">Localização &amp; Contato</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-olive-deep mt-2">
+          Atendimento no bairro Piçarra, Teresina - PI
+        </h2>
+        <p class="text-ink-soft text-sm sm:text-base mt-2">
+          Entre em contato pelo nosso canal oficial ou trace sua rota diretamente no mapa.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <!-- Endereço -->
+        <div class="p-6 rounded-2xl bg-white border border-cardline card-quality flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-amberfood-dark font-bold">Endereço Oficial</p>
+            <p class="font-display text-xl font-bold text-olive-deep mt-2">Av. Honório de Paiva</p>
+            <p class="text-sm text-ink-soft mt-1">Bairro Piçarra — Teresina - PI</p>
+            <p class="text-xs text-ink-muted mt-0.5">CEP 64015-125</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Av.+Honorio+de+Paiva,+Picarra,+Teresina+-+PI,+64015-125" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-olive-mid hover:text-amberfood-dark transition">
+            <span>Abrir Rota no Google Maps</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- WhatsApp Único -->
+        <div class="p-6 rounded-2xl bg-white border border-cardline card-quality flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-amberfood-dark font-bold">Telefone / WhatsApp Único</p>
+            <p class="font-display text-2xl font-bold text-olive-deep mt-2">(86) 9482-4144</p>
+            <p class="text-sm text-ink-soft mt-1">Almoço, marmitex e encomendas para empresas e famílias.</p>
+          </div>
+          <a href="https://wa.me/558694824144" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-emerald-700 hover:underline">
+            <span>Conversar no WhatsApp &rarr;</span>
+          </a>
+        </div>
+
+        <!-- E-mail & Horário -->
+        <div class="p-6 rounded-2xl bg-white border border-cardline card-quality flex flex-col justify-between shadow-sm">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-amberfood-dark font-bold">E-mail &amp; Funcionamento</p>
+            <a href="mailto:jr6197914@gmail.com" class="font-semibold text-olive-deep mt-2 block hover:text-amberfood-dark transition break-all text-sm">
+              jr6197914@gmail.com
+            </a>
+            <p class="text-sm text-ink-soft mt-3">
+              <strong class="text-olive-deep">Horário:</strong> Seg a Sáb, das 10:30 às 15:00
+            </p>
+          </div>
+          <span class="mt-4 text-xs text-ink-muted">Aberta em 22/04/2021 • CNAE 56.11-2-01</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-olive-deep text-emerald-100/80 py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/15">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-white/10 border border-amberfood/50 flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="38" height="38" rx="10" stroke="#D97706" stroke-width="1.3" stroke-opacity="0.7" />
+              <circle cx="17.5" cy="24.5" r="5.5" stroke="#FAF8F4" stroke-width="2" />
+              <path d="M20.5 27.5L23.5 31" stroke="#D97706" stroke-width="2.1" stroke-linecap="round" />
+              <path d="M26.5 30V19H30.2C32 19 33 20 33 21.8C33 23.4 31.9 24.4 30.2 24.4H26.5M29.8 24.4L33 30" stroke="#FAF8F4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg font-bold text-white tracking-wide">Quality Comércio e Alimentos</span>
+            <p class="text-emerald-100/70 mt-0.5">Refeições caseiras, pratos executivos e marmitex em Teresina - PI.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-6 font-medium text-emerald-50">
+          <a href="#inicio" class="hover:text-amber-300 transition">Início</a>
+          <a href="#sobre" class="hover:text-amber-300 transition">Sobre</a>
+          <a href="#cardapio" class="hover:text-amber-300 transition">Cardápio</a>
+          <a href="#orcamento" class="hover:text-amber-300 transition">Orçamento</a>
+          <a href="#contato" class="hover:text-amber-300 transition">Contato</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-white font-semibold">
+            QUALITY REFEIÇÕES LTDA (Quality Comércio e Alimentos) — CNPJ: 41.663.281/0001-40
+          </p>
+          <p class="text-emerald-100/70 mt-0.5">
+            Av. Honório de Paiva — Bairro Piçarra, Teresina - PI, CEP 64015-125 • WhatsApp: (86) 9482-4144 • E-mail: jr6197914@gmail.com
+          </p>
+        </div>
+        <p class="sm:text-right text-emerald-100/70">
+          &copy; <span id="currentYear"></span> Quality Refeições LTDA. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 8. MODAL INTERATIVO DE PEDIDO / ORÇAMENTO ==================== -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-sm p-4">
+    <div class="bg-white border border-cardline rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeOrderModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-ink-muted hover:text-olive-deep p-1.5 rounded-xl hover:bg-cream transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-amberfood-dark font-bold">Pedido / Orçamento</span>
+      <h3 class="font-display text-2xl font-bold text-olive-deep mt-1">Quality Alimentos</h3>
+      <p class="text-xs text-ink-muted mt-1 mb-5">Gere seu protocolo exclusivo QR-XXXX e envie pelo WhatsApp.</p>
+
+      <form id="modalOrderForm" class="space-y-3.5" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1">Nome / Empresa *</label>
+          <input type="text" id="modalName" required placeholder="Digite seu nome ou empresa" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1">WhatsApp *</label>
+          <input type="tel" id="modalPhone" required placeholder="(86) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+        </div>
+
+        <div>
+          <label for="modalItem" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1">Categoria / Item *</label>
+          <select id="modalItem" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid">
+            <option value="Prato Executivo da Casa">Prato Executivo da Casa</option>
+            <option value="Filé de Frango à Parmegiana">Filé de Frango à Parmegiana</option>
+            <option value="Marmitex Executiva / Corporativa">Marmitex Executiva / Corporativa</option>
+            <option value="Combo Família (Serve 4)">Combo Família (Serve 4)</option>
+            <option value="Bife Acebolado na Chapa">Bife Acebolado na Chapa</option>
+            <option value="Frango Grelhado com Ervas">Frango Grelhado com Ervas</option>
+            <option value="Baião de Dois & Farofa">Baião de Dois &amp; Farofa</option>
+            <option value="Saladas Frescas da Estação">Saladas Frescas da Estação</option>
+            <option value="Fornecimento Recorrente p/ Empresas">Fornecimento Recorrente p/ Empresas</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalQty" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1">Quantidade Estimada *</label>
+          <input type="text" id="modalQty" required placeholder="Ex: 2 unidades ou 15 marmitex/dia" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+        </div>
+
+        <div>
+          <label for="modalNotes" class="block text-xs uppercase tracking-wider text-ink-muted font-bold mb-1">Observações *</label>
+          <input type="text" id="modalNotes" required placeholder="Ex: Sem cebola, retirada às 12h..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cardline text-ink text-sm focus:outline-none focus:border-olive-mid" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-olive-deep hover:bg-olive-mid text-white font-bold py-3 rounded-xl transition shadow-softcard cursor-pointer">
+          Gerar Protocolo QR-XXXX
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-cream border border-olive-mid/35 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-base font-bold text-olive-deep">Protocolo Confirmado</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-amberfood text-white font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-ink-soft bg-white p-3 rounded-xl border border-cardline leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-cardline bg-white hover:border-olive-mid text-olive-deep text-xs font-bold transition cursor-pointer">
+              Copiar Pedido
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+              Enviar pelo WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-emerald-700 font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Número oficial único de WhatsApp da Quality Comércio e Alimentos
+    const WHATSAPP_NUMBER = '558694824144';
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Controle do menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro em tempo real do cardápio
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('.menu-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-olive-deep', 'text-white', 'font-bold');
+          b.classList.add('text-ink-soft', 'font-medium');
+        });
+        btn.classList.add('bg-olive-deep', 'text-white', 'font-bold');
+        btn.classList.remove('text-ink-soft', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        menuCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do modal de pedido/orçamento
+    const orderModal = document.getElementById('orderModal');
+    const modalItemSelect = document.getElementById('modalItem');
+
+    function openOrderModal(itemName) {
+      if (itemName && modalItemSelect) {
+        modalItemSelect.value = itemName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    orderModal.addEventListener('click', (e) => {
+      if (e.target === orderModal) closeOrderModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !orderModal.classList.contains('hidden')) {
+        closeOrderModal();
+      }
+    });
+
+    // Gera protocolo exclusivo QR-XXXX
+    function buildOrderProtocol(name, phone, item, qty, notes) {
+      const protocol = 'QR-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `QUALITY COMÉRCIO E ALIMENTOS (Quality Refeições LTDA)\n` +
+        `CNPJ: 41.663.281/0001-40\n` +
+        `Protocolo: ${protocol}\n` +
+        `Nome/Empresa: ${name}\n` +
+        `WhatsApp: ${phone}\n` +
+        `Item/Categoria: ${item}\n` +
+        `Quantidade: ${qty}\n` +
+        `Observações: ${notes}\n` +
+        `Endereço: Av. Honório de Paiva — Piçarra, Teresina - PI`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const item = document.getElementById('quickItem').value;
+      const qty = document.getElementById('quickQty').value.trim();
+      const notes = document.getElementById('quickNotes').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !qty || !notes) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildOrderProtocol(name, phone, item, qty, notes);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const item = modalItemSelect.value;
+      const qty = document.getElementById('modalQty').value.trim();
+      const notes = document.getElementById('modalNotes').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !qty || !notes) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildOrderProtocol(name, phone, item, qty, notes);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar resumo com 1 clique
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.textContent = 'Pedido copiado!';
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto acima para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto no WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Quality Comércio e Alimentos! Gostaria de confirmar a seguinte solicitação:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
